@@ -1,5 +1,8 @@
 # AI Content Rewriter
 
+## Live Demo
+[Streamlit App]https://ai-content-rewriter-lyl.streamlit.app/
+
 ## Project Overview
 **AI Content Rewriter** is a lightweight Streamlit prototype for **Chinese content rewriting** with **platform-aware** and **format-aware** outputs. It is designed as a portfolio-ready demonstration of writing assistance workflows (summarization, key point extraction, rewriting, title suggestions, and export), implemented with **rule-based and template-based** methods.
 
